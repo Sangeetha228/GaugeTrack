@@ -8,6 +8,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
 ## Project Overview
 
@@ -26,15 +27,50 @@ and support efficient quality management operations.
 
 ## Live Demonstration
 
-🔗 [GaugeTrack Pro - Live Website](https://gauge-management-system.netlify.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Application-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://gauge-management-system.netlify.app/)
+
+**Live Application:**  
+https://gauge-management-system.netlify.app/
+
+**GitHub Repository:**  
+https://github.com/Sangeetha228/GaugeTrack
+
+## Role-Based Demo Login Credentials
+
+The application provides four dedicated user roles to demonstrate
+the complete department-wise gauge management and calibration workflow.
+
+| Role | Email | Password |
+|------|-------|----------|
+| Admin | sangeethavrushabendra@gmail.com | `Sangeetha's@1234` |
+| User Department | sangeethavrushabendra+user@gmail.com | `SangeethaV's@1234` |
+| Quality Control (QC) | sangeethavrushabendra+qc@gmail.com | `SangeethaV's@2002` |
+| Calibration Laboratory | sangeethavrushabendra+lab@gmail.com | `SangeethaV's@321` |
+
+### How to Access the Application
+
+1. Open the live application link.
+2. Enter the email address and password for the respective role.
+3. Access the role-specific dashboard.
+4. Explore the available features and department-wise workflow.
+5. Log out and sign in with another role to demonstrate
+   the complete calibration lifecycle.
+
+> These accounts are intended for demonstration and technical
+> evaluation purposes only. Please use sample data and avoid
+> uploading confidential information.
 
 ## Deployment
 
-- Frontend Hosting: Netlify
-- Frontend: React.js
-- Backend: Python FastAPI
-- Database: SQLite / MySQL
-- API Documentation: Swagger UI
+| Component | Technology |
+|-----------|------------|
+| Frontend Hosting | Netlify |
+| Frontend | React.js |
+| Backend | Python FastAPI |
+| Database | SQLite / MySQL |
+| API Documentation | Swagger UI |
+| Version Control | GitHub |
+
 ## Project Objectives
 
 - Digitize manual gauge management processes.
@@ -141,13 +177,14 @@ and support efficient quality management operations.
 | Frontend Framework | React.js |
 | Frontend Technologies | HTML, CSS, JavaScript |
 | Build Tool | Vite |
-| ORM | SQLAlchemy |
+| Database Toolkit | SQLAlchemy |
 | Local Database | SQLite |
 | Optional Database | MySQL |
 | Authentication | JWT |
 | API Documentation | Swagger UI |
 | Development Environment | VS Code |
 | Version Control | Git and GitHub |
+| Frontend Deployment | Netlify |
 
 ## System Architecture
 
@@ -159,7 +196,7 @@ flowchart TD
     B --> E[Calibration Management]
     B --> F[Approval Management]
     B --> G[Certificate Management]
-    C --> H[SQLAlchemy ORM]
+    C --> H[SQLAlchemy]
     D --> H
     E --> H
     F --> H
@@ -196,11 +233,47 @@ flowchart TD
     V --> W[Calibration Cycle Completed]
 ```
 
-## User Roles
+## User Roles and Responsibilities
 
 | Role | Responsibilities |
 |------|------------------|
-| Administrator | Complete workflow access |
+| Administrator | Complete workflow access and system administration |
+| User Department | Gauge registration, physical verification, handover and special requests |
+| Quality Control (QC) | Registration verification, gauge ID assignment, calibration scheduling, certificate verification and approvals |
+| Calibration Laboratory | Calibration processing, pass/fail results and draft certificate submission |
+
+### Administrator
+
+- Access the overall application.
+- Monitor gauge records and calibration activities.
+- Review workflow status across departments.
+- Access administrative operations and reports.
+
+### User Department
+
+- Register new gauges and measuring instruments.
+- Submit instrument details and supporting documents.
+- Participate in gauge verification and handover.
+- Submit lost, deletion, exemption and extension requests.
+- Track gauge status and calibration history.
+
+### Quality Control Department
+
+- Verify gauge registration details.
+- Approve or reject gauge registration.
+- Assign unique gauge identification numbers.
+- Configure calibration frequency.
+- Monitor upcoming and overdue calibrations.
+- Review abnormalities and special requests.
+- Verify calibration certificates.
+
+### Calibration Laboratory
+
+- Receive instruments for calibration.
+- Record calibration results.
+- Upload draft calibration certificates.
+- Report calibration failures.
+- Participate in gauge return and verification.
 
 ## Project Structure
 
@@ -234,11 +307,11 @@ GaugeTrack/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/Nishanthgowda2/GaugeTrack-Pro.git
+git clone https://github.com/Sangeetha228/GaugeTrack.git
 ```
 
 ```bash
-cd GaugeTrack-Pro
+cd GaugeTrack
 ```
 
 Open the GaugeTrack folder if the repository contains it as a
@@ -306,11 +379,11 @@ http://localhost:5173
 
 FastAPI provides interactive REST API documentation.
 
-Swagger UI:
+**Swagger UI:**
 
 http://localhost:8000/docs
 
-ReDoc:
+**ReDoc:**
 
 http://localhost:8000/redoc
 
@@ -340,10 +413,13 @@ to GitHub.
 
 | Role | Username | Password |
 |------|----------|----------|
-| Administrator | admin | Demo123! |
+| Administrator | admin | `Demo123!` |
 
-These credentials are intended for local demonstration only.
-Replace default credentials before public deployment.
+These credentials are intended for the original local
+development environment only.
+
+For the hosted application, use the email-based credentials
+provided in the Role-Based Demo Login Credentials section.
 
 ## Business Benefits
 
@@ -372,8 +448,8 @@ The project requires validation across the following areas:
 - Security testing.
 - Deployment testing.
 
-Python syntax checks have been performed. Full runtime,
-browser and MySQL integration testing remain to be completed.
+Comprehensive runtime, browser, security and database integration
+testing are required before production use.
 
 ## Future Enhancements
 
@@ -393,15 +469,19 @@ browser and MySQL integration testing remain to be completed.
 This application is an interview prototype demonstrating
 industrial gauge and calibration management workflows.
 
+The frontend application is publicly accessible through Netlify.
+
 Physical verification, hardcopy certificate verification and
 gauge handover are recorded through manual confirmations.
 
-Production deployment, security hardening, comprehensive
-testing and infrastructure configuration are pending.
+Production security hardening, comprehensive testing and
+infrastructure validation remain future requirements.
 
 ## Developer
 
 **Sangeetha V**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Sangeetha228-181717?style=for-the-badge&logo=github)](https://github.com/Sangeetha228)
 
 ## Acknowledgement
 
@@ -409,6 +489,10 @@ This project was developed as a technical interview assignment
 based on an industrial gauge registration, calibration and
 quality control workflow.
 
+The application demonstrates the practical implementation of
+software development, database management, REST API integration,
+role-based authentication and industrial workflow automation.
+
 ---
 
-GaugeTrack Pro — Digital Quality Operations and Calibration Management
+**GaugeTrack Pro — Digital Quality Operations and Calibration Management**
