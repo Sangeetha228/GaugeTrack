@@ -330,9 +330,6 @@ to GitHub.
 | Role | Username | Password |
 |------|----------|----------|
 | Administrator | admin | Demo123! |
-| User Department | user | Demo123! |
-| Quality Control | qc | Demo123! |
-| Calibration Lab | lab | Demo123! |
 
 These credentials are intended for local demonstration only.
 Replace default credentials before public deployment.
