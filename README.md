@@ -190,9 +190,6 @@ flowchart TD
 | Role | Responsibilities |
 |------|------------------|
 | Administrator | Complete workflow access |
-| User Department | Gauge registration, handover and requests |
-| Quality Control | Verification, scheduling and approvals |
-| Calibration Lab | Calibration results and draft certificates |
 
 ## Project Structure
 
