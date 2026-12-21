@@ -396,12 +396,7 @@ testing and infrastructure configuration are pending.
 
 ## Developer
 
-**Nishanth B G**
-
-Computer Science Engineering
-
-- GitHub: https://github.com/Nishanthgowda2
-- LinkedIn: https://www.linkedin.com/in/nishanthbg/
+**Sangeetha V**
 
 ## Acknowledgement
 
