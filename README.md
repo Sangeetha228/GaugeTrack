@@ -24,6 +24,17 @@ The system is designed to reduce manual documentation, improve
 instrument traceability, minimize missed calibration deadlines
 and support efficient quality management operations.
 
+## Live Demonstration
+
+🔗 [GaugeTrack Pro - Live Website](https://gauge-management-system.netlify.app/)
+
+## Deployment
+
+- Frontend Hosting: Netlify
+- Frontend: React.js
+- Backend: Python FastAPI
+- Database: SQLite / MySQL
+- API Documentation: Swagger UI
 ## Project Objectives
 
 - Digitize manual gauge management processes.
